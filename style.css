@@ -1,0 +1,84 @@
+/* إعدادات عامة مريحة للعين */
+body {
+    background-color: #e6d85b;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    direction: rtl;
+    text-align: center;
+    padding: 30px;
+    font-size: large;
+}
+h3 {
+    text-align: center;      /* bach iji l'عنوان f l'wast nichan */
+    color: #2c3e50;          /* lawn zarq ghameq professional */
+    font-size: 28px;         /* kabbarna l'ktiba chwiya */
+    margin-top: 30px;        /* khlina l'khwa l'fouq */
+    margin-bottom: 20px;     /* khlina l'khwa binou u bin l'boutonat */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* ila bghiti t-zid star sghir t-teht l'عنوان bach ibân décoration nadi */
+h3::after {
+    content: '';
+    display: block;
+    width: 60px;             /* ard l'star */
+    height: 4px;             /* ghold l'star */
+    background-color: #3498db; /* lawn azraq fatih */
+    margin: 10px auto 0;     /* bach iji f l'wast l'teht h3 */
+    border-radius: 2px;
+}
+
+/* ستايل الجدول اللي فيه "الدورة الأولى" */
+table {
+    width: 90%;
+    max-width: 600px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 15px;
+}
+
+/* الخانة المشتركة الفوقانية */
+.main-header {
+    background-color: #2c3e50;
+    color: white;
+    font-size: 1.5rem;
+}
+
+/* تحويل الرابط لـ "زر ناضي" */
+.matières {
+    width: 80%;           /* bach l'button takhod 80% mn ard l'chach */
+    display: block;       /* darouriya bach l'margin tkhdem */
+    margin: 10px auto;    /* 10px l'foq u l'teht, u 'auto' bach tji f l'wast */
+    padding: 15px;        /* bach t'ati l'ittisa' l'lktiba dakhel l'button */
+    text-align: center;   /* bach tji l'ktiba f l'wast */
+    cursor: pointer;
+    border-radius: 10px;  
+    text-decoration: none;  
+      /* bach yban sbe' mlli t'ht l'mouse */
+      font-size: 22px;         /* kabbarna l'ktiba (tqed t-zid aktar ila bghiti) */
+    font-weight: bold;       /* bach tji l'ktiba ghlida u bayna */
+    font-family: 'Cairo', sans-serif; /* ila bghiti font zwina l'l'arabia */
+}
+
+/* ila bghiti tkhalli l'container kamel iji f l'wast */
+body {
+    text-align: center;
+}
+
+.matières:hover {
+    background: #810404; /* كيولي أخضر ملي كتحط عليه */
+    transform: scale(1.02);
+}
+.a{
+    text-decoration: none;
+    font-size: large;
+}
